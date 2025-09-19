@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+deepface 
+opencv-python 
+pytesseract
+rapidfuzz
+numpy 
+pillow
+tf-keras
+pdfplumber

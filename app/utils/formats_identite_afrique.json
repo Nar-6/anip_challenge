@@ -1,0 +1,60 @@
+{
+  "BJ": {
+    "Passeport": {
+      "format": "BEN-##-#####",
+      "regex": "^BEN-[A-Z0-9]{2}-[A-Z0-9]{5}$",
+      "longueur": 10,
+      "type": "alphanumeric",
+      "exemple": "BEN-AO-01001",
+      "description": "Passeport béninois"
+    },
+    "Permis de conduire": {
+      "format": "##########",
+      "regex": "^[0-9]{12}$",
+      "longueur": 12,
+      "type": "numeric",
+      "exemple": "123456789011",
+      "description": "Permis de conduire béninois"
+    },
+    "CIP": {
+      "format": "########",
+      "regex": "^[0-9]{14}$",
+      "longueur": 14,
+      "type": "numeric",
+      "exemple": "20520429373622",
+      "description": "Carte d'identité professionnelle délivrée par L'ANIP"
+    },
+    "CNI": {
+      "format": "########",
+      "regex": "[0-9]{10}",
+      "longueur": 10,
+      "type": "numeric",
+      "exemple": "6373924025",
+      "description": "Carte nationale d'identité délivrée par L'ANIP"
+    },
+    "Numéro fiscal": {
+      "format": "##########",
+      "regex": "^[0-9]{10}$",
+      "longueur": 10,
+      "type": "numeric",
+      "exemple": "1234567890",
+      "description": "Numéro d'identification fiscale"
+    },
+    "Carte d'électeur": {
+      "format": "BE-########",
+      "regex": "^BE-[0-9]{8}$",
+      "longueur": 11,
+      "type": "alphanumeric",
+      "exemple": "BE-12345678",
+      "description": "Carte d'électeur béninoise"
+    },
+    "Numéro de sécurité sociale": {
+      "format": "###-##-####",
+      "regex": "^[0-9]{3}-[0-9]{2}-[0-9]{4}$",
+      "longueur": 11,
+      "type": "numeric",
+      "exemple": "123-45-6789",
+      "description": "Numéro de sécurité sociale"
+    }
+  }
+}
