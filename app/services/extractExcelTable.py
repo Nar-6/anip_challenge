@@ -1,12 +1,17 @@
 # encoding: utf-8
+import os
 import sys
 import json
+from tempfile import NamedTemporaryFile
 import pandas as pd
 
-def extract_tables_from_excel(file_path):
+def extract_tables_from_excel(img_bytes: bytes):
     try:
         # Lire toutes les feuilles (sheets) du fichier Excel
-        xls = pd.read_excel(file_path, sheet_name=None)
+        tmp = NamedTemporaryFile(suffix=".jpg", delete=False)
+        tmp.write(img_bytes)
+        tmp.close()
+        xls = pd.read_excel(tmp.name, sheet_name=None)
 
         all_tables = []
         for sheet_name, df in xls.items():
@@ -18,6 +23,7 @@ def extract_tables_from_excel(file_path):
                     "rows": cleaned_rows
                 })
 
+        os.remove(tmp.name)
         return all_tables
     except Exception as e:
         return {"error": str(e)}
